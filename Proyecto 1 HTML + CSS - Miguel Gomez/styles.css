@@ -1,4 +1,4 @@
-/* Reset básico */
+/* ReseT */
 * {
     margin: 0;
     padding: 0;
@@ -72,7 +72,9 @@ h2 {
     margin-bottom: 15px;
 }
 
-/* Cabecera y navegación (Flexbox) */
+
+
+/* Flexbox */
 .cabecera {
     border-bottom: 1px solid var(--borde);
     background-color: var(--negro);
@@ -119,6 +121,7 @@ nav a {
 nav a:hover {
     color: var(--dorado);
 }
+
 
 /* Sección principal */
 .hero {
@@ -167,6 +170,7 @@ nav a:hover {
     color: var(--dorado);
 }
 
+
 /* Sobre nosotros */
 .nosotros {
     display: flex;
@@ -197,7 +201,8 @@ nav a:hover {
     font-size: 1.25rem;
 }
 
-/* Portafolio de productos (CSS Grid) */
+
+/* CSS Grid */
 .seccion-productos {
     background-color: var(--fondo-secundario);
     border-top: 1px solid var(--borde);
@@ -258,6 +263,7 @@ nav a:hover {
     margin-top: 18px;
 }
 
+
 /* Contacto */
 .contacto {
     display: grid;
@@ -302,6 +308,7 @@ textarea {
     resize: vertical;
 }
 
+
 /* Pie de página */
 footer {
     border-top: 1px solid var(--borde);
@@ -333,6 +340,7 @@ footer {
     text-decoration: underline;
 }
 
+
 /* Diseño para tablets */
 @media (max-width: 950px) {
     .galeria {
@@ -348,6 +356,7 @@ footer {
     }
 }
 
+
 /* Menú adaptable para pantallas estrechas */
 @media (max-width: 760px) {
     .menu {
@@ -362,6 +371,8 @@ footer {
         flex-wrap: wrap;
     }
 }
+
+
 
 /* Diseño para móviles */
 @media (max-width: 600px) {
@@ -399,6 +410,8 @@ footer {
         padding: 22px;
     }
 }
+
+
 
 /* Reducir movimiento si el usuario lo prefiere */
 @media (prefers-reduced-motion: reduce) {
