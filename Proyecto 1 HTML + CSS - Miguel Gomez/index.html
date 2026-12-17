@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de Panadería Gómez, una panadería y pastelería familiar con elaboración artesana desde 1940.">
+    <meta name="author" content="Miguel Gómez">
+    <meta name="keywords" content="Panadería Gómez, pan artesanal, bollería, pastelería">
+    <title>Panadería Gómez | Desde 1940</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+
+    <!-- Cabecera y menú de navegación -->
+    <header class="cabecera">
+        <div class="contenedor menu">
+            <a class="marca" href="#inicio">
+                <span>Panadería Gómez</span>
+                <small>Elaboración artesana · Desde 1940</small>
+            </a>
+            <nav aria-label="Menú principal">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+
+    <main>
+        <!-- Presentación principal -->
+        <section id="inicio" class="hero">
+            <div class="contenedor hero-contenido">
+                <p class="destacado">Tradición familiar desde 1940</p>
+                <h1>El sabor de<br>la tradición.</h1>
+                <p class="hero-texto">Pan, bollería y pastelería artesana. El cariño de hacer las cosas bien, desde nuestras manos hasta tu mesa.</p>
+                <a class="boton" href="#productos">Descubre nuestros productos</a>
+            </div>
+        </section>
+
+
+
+        <!-- Historia de la panadería -->
+        <section id="nosotros" class="seccion">
+            <div class="contenedor nosotros">
+                <div class="foto-logo">
+                    <!-- Logotipo original incrustado para mantener solo dos archivos. -->
+                    <img src="Fotos/logitipo.jpg" alt="Logotipo de Panadería-Pastelería Gómez, elaboración artesana desde 1940" width="360" height="360">
+                </div>
+                <div>
+                    <p class="destacado">Nuestra historia</p>
+                    <h2>Una tradición de familia</h2>
+                    <p>Panadería Gómez es una panadería familiar que apuesta por la elaboración artesana desde 1940. Nuestra identidad se basa en el cuidado de cada producto, el respeto por la tradición y la pasión por nuestro oficio.</p>
+                    <p>Desde el pan de cada día hasta los dulces de las ocasiones especiales, queremos compartir el sabor de los productos de siempre.</p>
+                    <p class="firma">Panadería y pastelería Gómez</p>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Portafolio: cuatro colecciones de productos -->
+        <section id="productos" class="seccion seccion-productos">
+            <div class="contenedor">
+                <div class="titulo-seccion">
+                    <p class="destacado">Nuestro portafolio</p>
+                    <h2>Hecho para disfrutar</h2>
+                    <p>Descubre nuestras cuatro especialidades artesanales.</p>
+                </div>
+                <div class="galeria">
+                    <article class="tarjeta">
+                        <img src="Fotos/pan.jpg" alt="Variedad de panes artesanales en cestas" loading="lazy" width="800" height="520">
+                        <div class="tarjeta-texto">
+                            <h3>Pan artesanal</h3>
+                            <p>Panes tradicionales, integrales y de semillas, perfectos para acompañar cada comida.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <img src="Fotos/bolleria.jpg" alt="Croissants dorados recién horneados" loading="lazy" width="800" height="520">
+                        <div class="tarjeta-texto">
+                            <h3>Bollería</h3>
+                            <p>Croissants, palmeras y otras piezas dulces para disfrutar en el desayuno o la merienda.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <img src="Fotos/pateleria.jpg" alt="Porciones de tarta de chocolate" loading="lazy" width="800" height="520">
+                        <div class="tarjeta-texto">
+                            <h3>Pastelería</h3>
+                            <p>Bizcochos, tartas y creaciones dulces para compartir en los momentos especiales.</p>
+                        </div>
+                    </article>
+                    <article class="tarjeta">
+                        <img src="Fotos/dulce.jpg" alt="Galletas de chocolate sobre una mesa de madera" loading="lazy" width="800" height="520">
+                        <div class="tarjeta-texto">
+                            <h3>Dulces tradicionales</h3>
+                            <p>Pequeños caprichos de elaboración artesana que recuerdan el sabor de casa.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Formulario de contacto-->
+        <section id="contacto" class="seccion">
+            <div class="contenedor contacto">
+                <div>
+                    <p class="destacado">Estamos en contacto</p>
+                    <h2>¿Hablamos?</h2>
+                    <p>Si quieres saber más sobre nuestros productos o tienes alguna consulta, puedes utilizar este formulario de demostración.</p>
+                </div>
+                <form action="#contacto">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Tu nombre" required>
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" placeholder="ejemplo@correo.com" required>
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje" required></textarea>
+                    <button class="boton" type="submit">Enviar mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="contenedor pie">
+            <div>
+                <a href="#inicio" class="marca">Panadería Gómez</a>
+                <p>&copy; 2026 Panadería Gómez. Tradición artesana desde 1940.</p>
+            </div>
+            <div class="enlaces-pie">
+                <a href="https://www.instagram.com/panaderiapasteleriagomez/">Instagram</a>
+                <a href="https://www.facebook.com/panbolleriagomez/?locale=es_ES">Facebook</a>
+                <a href="#inicio">Volver arriba ↑</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
